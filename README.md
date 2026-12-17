@@ -47,3 +47,7 @@ First Person template.
 Epic Online Services credentials have been removed from the public
 source code. A valid EOS configuration is required to enable online
 multiplayer when building the project from source.
+
+## Author
+
+**Ervin Szabó**
